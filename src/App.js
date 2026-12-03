@@ -3,6 +3,8 @@ import "./App.css";
 import Navbar from "./Components/Navbar";
 import Home from "./Pages/Home";
 import About from "./Pages/About";
+import Contact from "./Pages/Contact";
+import UmraPackages from "./Pages/UmraPackages";
 import {BrowserRouter as Router,Route,Routes } from "react-router-dom";
 
 function App() {
@@ -11,8 +13,10 @@ function App() {
       <Router>
       <Navbar />
       <Routes >
-        <Route path="/" exact component={Home} />
-        <Route path="/about" component={About} />
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/umra-packages" element={<UmraPackages />} />
       </Routes >
       </Router>
     </div>

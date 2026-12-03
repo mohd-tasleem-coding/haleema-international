@@ -18,6 +18,7 @@ function Navbar() {
         <Link to="/menu">Menu</Link>
         <Link to="/about">About</Link>
         <Link to="/contact">Contact</Link>
+        <Link to="/umra-packages">Umra Packages</Link>
         <button onClick={() => setOpenLinks(!openLinks)} aria-label="Toggle menu">
           <ReorderIcon />
         </button>
